@@ -9,7 +9,7 @@ An early test version of a snowy racing game. Race three rivals over two laps of
 ## Download
 
 1. Go to [the latest version](https://github.com/ChrisRMC04/outland-racing/releases/latest).
-2. Download `Outland-Racing-0.1.0-mac.zip`.
+2. Download `Outland-Racing-0.1.2-mac.zip`.
 3. Double-click the file to unpack it.
 
 You need a Mac with an Apple chip (M1 or newer) and macOS 14 or later. It does not work on Windows.
